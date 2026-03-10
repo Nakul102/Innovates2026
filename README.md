@@ -2,7 +2,7 @@
 
 > **A multi-platform solution for urban flood risk awareness, safe routing, and citizen issue management in Delhi.**
 ## 🎥 Detailed Walkthrough
-[Watch the Detailed Video on YouTube](https://www.youtube.com/watch?v=Fx_W3hB4WNQ)
+[Watch the Detailed Video on YouTube](https://youtu.be/g-2Ar9ZClKI)
 
  ![Stack](https://img.shields.io/badge/Stack-FastAPI%20%7C%20Next.js%20%7C%20Expo-orange) ![License](https://img.shields.io/badge/License-MIT-green)
 
