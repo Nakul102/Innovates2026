@@ -1,0 +1,1 @@
+export const API_BASE_URL ="https://geomap.api-easy-eats-canteen.sbs";
